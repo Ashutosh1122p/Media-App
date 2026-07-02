@@ -1,0 +1,21 @@
+.main-container
+{
+  display:flex;
+  background-color: rgb(151, 186, 183);
+}
+.H-F-container{
+  width:100vw;
+}
+
+.sidebar
+{
+  height:100;
+}
+.form-add-post
+{
+  background-color:bisque;
+  border:3px double black;
+  width: auto;
+  padding:20px ;
+  border-radius:20px;
+}
